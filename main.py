@@ -1,4 +1,4 @@
-print('Hello, class')
+print("Hello, class")
 
 def greet(name):
     return f"Hello, {name}"
